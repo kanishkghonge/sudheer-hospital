@@ -92,6 +92,7 @@ body {
   padding: 15px 20px;
   max-width: 1400px;
   margin: 0 auto;
+  min-height: 90px;
 }
 
 .logo-container {
@@ -178,7 +179,7 @@ body {
   background: linear-gradient(135deg, var(--primary-blue) 0%, var(--accent-yellow) 50%, var(--white) 100%);
   background-size: 200% 200%;
   animation: gradientShift 8s ease infinite;
-  padding: 120px 20px 60px;
+  padding: 140px 20px 60px;
   overflow: hidden;
 }
 
@@ -232,6 +233,8 @@ body {
   text-align: center;
   max-width: 900px;
   animation: fadeInUp 1s ease;
+  width: 100%;
+  padding: 0 10px;
 }
 
 @keyframes fadeInUp {
@@ -1453,75 +1456,246 @@ section.visible {
     transform: rotate(-45deg) translate(7px, -7px);
   }
 
+  .header-container {
+    padding: 10px 15px;
+    min-height: 70px;
+  }
+
   .logo-container {
-    width: 90px;
-    height: 90px;
+    width: 70px;
+    height: 70px;
   }
 
   .hero {
-    padding: 100px 20px 40px;
+    padding: 140px 15px 40px;
+    min-height: 100vh;
   }
 
   .hero-title {
-    font-size: 32px;
+    font-size: 28px;
+    margin-bottom: 15px;
   }
 
   .hero-subtitle {
-    font-size: 20px;
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  .hero-text {
+    font-size: 15px;
+    margin-bottom: 25px;
+  }
+
+  .hero-cta {
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .btn {
+    padding: 12px 28px;
+    font-size: 15px;
   }
 
   .contact-strip {
     flex-direction: column;
-    gap: 15px;
+    gap: 12px;
+    padding: 20px 20px;
+    font-size: 14px;
+  }
+
+  .contact-item {
+    font-size: 14px;
+  }
+
+  .contact-item .icon {
+    font-size: 20px;
+  }
+
+  section {
+    padding: 60px 15px;
+  }
+
+  .section-title {
+    font-size: 28px;
+    margin-bottom: 35px;
+  }
+
+  .about-text p {
+    font-size: 16px;
+    text-align: left;
   }
 
   .doctors-grid {
     grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .doctor-card {
+    padding: 25px;
+  }
+
+  .doctor-image {
+    width: 150px;
+    height: 150px;
+  }
+
+  .doctor-name {
+    font-size: 20px;
+  }
+
+  .doctor-qualification {
+    font-size: 14px;
   }
 
   .services-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
     gap: 20px;
   }
 
   .service-card {
-    padding: 20px;
+    padding: 25px;
+  }
+
+  .service-icon {
+    font-size: 40px;
+  }
+
+  .service-card h3 {
+    font-size: 18px;
+  }
+
+  .service-card p {
+    font-size: 14px;
   }
 
   .health-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .health-card {
+    padding: 25px;
+  }
+
+  .health-card h3 {
+    font-size: 18px;
   }
 
   .testimonial-slider {
     flex-direction: column;
+    gap: 15px;
+  }
+
+  .testimonial-card {
+    padding: 30px 20px;
+  }
+
+  .testimonial-text {
+    font-size: 16px;
   }
 
   .slider-btn {
-    width: 40px;
-    height: 40px;
-    font-size: 20px;
+    width: 45px;
+    height: 45px;
+    font-size: 22px;
   }
 
   .appointment-form-container {
-    padding: 25px;
+    padding: 25px 20px;
+    border-radius: 20px;
   }
 
   .progress-indicator {
     overflow-x: auto;
     padding-bottom: 10px;
+    gap: 5px;
+  }
+
+  .progress-step {
+    width: 35px;
+    height: 35px;
+    font-size: 14px;
+  }
+
+  .form-step h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .doctor-option {
+    padding: 15px;
+  }
+
+  .option-content strong {
+    font-size: 16px;
+  }
+
+  .option-content span {
+    font-size: 13px;
   }
 
   .time-slots {
     grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .time-slot {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .step-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .step-buttons .btn {
+    width: 100%;
   }
 
   .contact-content {
     grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .contact-info-item {
+    gap: 15px;
+  }
+
+  .contact-info-item .icon {
+    font-size: 28px;
+  }
+
+  .contact-info-item h4 {
+    font-size: 18px;
+  }
+
+  .contact-info-item p {
+    font-size: 15px;
+  }
+
+  .footer {
+    padding: 50px 15px 20px;
   }
 
   .footer-content {
     grid-template-columns: 1fr;
     gap: 30px;
+  }
+
+  .footer-col h4 {
+    font-size: 18px;
+  }
+
+  .footer-col p,
+  .footer-col a {
+    font-size: 14px;
   }
 
   .whatsapp-btn {
@@ -1535,6 +1709,91 @@ section.visible {
     width: calc(100% - 40px);
     right: 20px;
     bottom: 85px;
+  }
+
+  .chat-body textarea {
+    min-height: 80px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-container {
+    padding: 8px 10px;
+    min-height: 60px;
+  }
+
+  .logo-container {
+    width: 60px;
+    height: 60px;
+  }
+
+  .hero {
+    padding: 120px 10px 30px;
+  }
+
+  .hero-title {
+    font-size: 24px;
+  }
+
+  .hero-subtitle {
+    font-size: 16px;
+  }
+
+  .hero-text {
+    font-size: 14px;
+  }
+
+  .btn {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+
+  .contact-strip {
+    padding: 15px;
+  }
+
+  section {
+    padding: 50px 10px;
+  }
+
+  .section-title {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .doctor-card {
+    padding: 20px;
+  }
+
+  .service-card {
+    padding: 20px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .time-slots {
+    grid-template-columns: 1fr;
+  }
+
+  .appointment-form-container {
+    padding: 20px 15px;
+  }
+
+  .progress-indicator {
+    gap: 3px;
+  }
+
+  .progress-step {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+  }
+
+  .progress-line {
+    min-width: 15px;
   }
 }
 
